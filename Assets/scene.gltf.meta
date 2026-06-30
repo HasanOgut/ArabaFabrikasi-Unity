@@ -1,0 +1,85 @@
+fileFormatVersion: 2
+guid: 4705bbe913faf714ca9e739d2f15817a
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\scene.bin
+    assetPath: Assets\scene.bin
+  - type: 1
+    originalUri: Assets\textures\steel_baseColor.jpeg
+    assetPath: Assets\textures\steel_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\steel_metallicRoughness.png
+    assetPath: Assets\textures\steel_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\steel_normal.png
+    assetPath: Assets\textures\steel_normal.png
+  - type: 1
+    originalUri: Assets\textures\base1_baseColor.jpeg
+    assetPath: Assets\textures\base1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\base1_metallicRoughness.png
+    assetPath: Assets\textures\base1_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\base1_normal.png
+    assetPath: Assets\textures\base1_normal.png
+  - type: 1
+    originalUri: Assets\textures\basetwo_baseColor.jpeg
+    assetPath: Assets\textures\basetwo_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\basetwo_metallicRoughness.png
+    assetPath: Assets\textures\basetwo_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\basetwo_normal.png
+    assetPath: Assets\textures\basetwo_normal.png
+  - type: 1
+    originalUri: Assets\textures\material_baseColor.jpeg
+    assetPath: Assets\textures\material_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\material_metallicRoughness.png
+    assetPath: Assets\textures\material_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\material_normal.png
+    assetPath: Assets\textures\material_normal.png
+  - type: 1
+    originalUri: Assets\textures\wire2_baseColor.jpeg
+    assetPath: Assets\textures\wire2_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\wire2_metallicRoughness.png
+    assetPath: Assets\textures\wire2_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\wire2_normal.png
+    assetPath: Assets\textures\wire2_normal.png
+  - type: 1
+    originalUri: Assets\textures\lambert1_baseColor.jpeg
+    assetPath: Assets\textures\lambert1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\lambert1_metallicRoughness.png
+    assetPath: Assets\textures\lambert1_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\lambert1_normal.png
+    assetPath: Assets\textures\lambert1_normal.png
+  reportItems: []
